@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <UseAppHost>false</UseAppHost>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/Scripts/ArenaRules.cs;../Assets/Scripts/WalkSurface.cs;../Assets/Scripts/CampusField.cs;../Assets/Scripts/SquadWire.cs;../Assets/Scripts/SquadHost.cs;../Assets/Scripts/SquadMatch.cs;../Tests/MotionMath.cs" />
+    <Content Include="../Assets/Campus/terrain.bytes" Link="terrain.bytes" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

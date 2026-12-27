@@ -1,0 +1,1948 @@
+{
+  "stats": {
+    "bake": 177554,
+    "tower": 30888,
+    "aerial": 60742,
+    "sign": 90,
+    "door": 55636,
+    "court": 146436,
+    "rail": 1356,
+    "statue": 90257,
+    "tree": 51684,
+    "student": 69422,
+    "visitor": 298920,
+    "detail": 130196,
+    "portrait": 101580
+  },
+  "trees": 4307,
+  "joints": 20,
+  "visitors": 91,
+  "entries": [
+    {
+      "name": "West Taihu | context",
+      "mode": "bake",
+      "vertices": 10901,
+      "triangles": 4340
+    },
+    {
+      "name": "Outer buildings | factories and fields",
+      "mode": "bake",
+      "vertices": 15928,
+      "triangles": 7137
+    },
+    {
+      "name": "Mengjin River | canals",
+      "mode": "bake",
+      "vertices": 43695,
+      "triangles": 20120
+    },
+    {
+      "name": "Campus greens | roads",
+      "mode": "bake",
+      "vertices": 7717,
+      "triangles": 3023
+    },
+    {
+      "name": "Residential quarter | paths",
+      "mode": "bake",
+      "vertices": 10502,
+      "triangles": 4680
+    },
+    {
+      "name": "Academic quarter | avenues",
+      "mode": "bake",
+      "vertices": 16507,
+      "triangles": 6640
+    },
+    {
+      "name": "Canal | twin bridges and terraces",
+      "mode": "bake",
+      "vertices": 8472,
+      "triangles": 3160
+    },
+    {
+      "name": "Campus heart | gardens and east gate pond",
+      "mode": "bake",
+      "vertices": 9694,
+      "triangles": 4028
+    },
+    {
+      "name": "Library ring | divided lanes",
+      "mode": "bake",
+      "vertices": 8090,
+      "triangles": 3868
+    },
+    {
+      "name": "J1 立德楼",
+      "mode": "bake",
+      "vertices": 11736,
+      "triangles": 4316
+    },
+    {
+      "name": "J2 立功楼",
+      "mode": "bake",
+      "vertices": 10870,
+      "triangles": 4044
+    },
+    {
+      "name": "J3 立言楼",
+      "mode": "bake",
+      "vertices": 13270,
+      "triangles": 4900
+    },
+    {
+      "name": "J4 立行楼",
+      "mode": "bake",
+      "vertices": 12916,
+      "triangles": 4876
+    },
+    {
+      "name": "Boya Residence 1",
+      "mode": "bake",
+      "vertices": 1878,
+      "triangles": 686
+    },
+    {
+      "name": "Boya Residence 2",
+      "mode": "bake",
+      "vertices": 1878,
+      "triangles": 686
+    },
+    {
+      "name": "Boya Residence 3",
+      "mode": "bake",
+      "vertices": 1878,
+      "triangles": 686
+    },
+    {
+      "name": "Boya Residence 4",
+      "mode": "bake",
+      "vertices": 1878,
+      "triangles": 686
+    },
+    {
+      "name": "Boya Residence 5",
+      "mode": "bake",
+      "vertices": 1820,
+      "triangles": 674
+    },
+    {
+      "name": "Boya Residence 6",
+      "mode": "bake",
+      "vertices": 1878,
+      "triangles": 686
+    },
+    {
+      "name": "Boya Residence 7",
+      "mode": "bake",
+      "vertices": 1820,
+      "triangles": 674
+    },
+    {
+      "name": "Boya Residence 8",
+      "mode": "bake",
+      "vertices": 2103,
+      "triangles": 775
+    },
+    {
+      "name": "Boya Residence 9",
+      "mode": "bake",
+      "vertices": 2996,
+      "triangles": 1094
+    },
+    {
+      "name": "Boya Residence 10",
+      "mode": "bake",
+      "vertices": 15650,
+      "triangles": 5834
+    },
+    {
+      "name": "Boya Residence 11",
+      "mode": "bake",
+      "vertices": 9760,
+      "triangles": 3650
+    },
+    {
+      "name": "Boya Residence 12",
+      "mode": "bake",
+      "vertices": 23078,
+      "triangles": 10116
+    },
+    {
+      "name": "Boya Residence 13",
+      "mode": "bake",
+      "vertices": 16740,
+      "triangles": 7400
+    },
+    {
+      "name": "Dining Hall 1",
+      "mode": "bake",
+      "vertices": 4268,
+      "triangles": 1594
+    },
+    {
+      "name": "Dining Hall 2",
+      "mode": "bake",
+      "vertices": 4208,
+      "triangles": 1584
+    },
+    {
+      "name": "West service facilities",
+      "mode": "bake",
+      "vertices": 3340,
+      "triangles": 1214
+    },
+    {
+      "name": "Information Centre | podium",
+      "mode": "bake",
+      "vertices": 27564,
+      "triangles": 11662
+    },
+    {
+      "name": "Information Centre | tower and skybridge",
+      "mode": "bake",
+      "vertices": 2892,
+      "triangles": 1262
+    },
+    {
+      "name": "Gehu Gymnasium",
+      "mode": "bake",
+      "vertices": 8355,
+      "triangles": 3452
+    },
+    {
+      "name": "Liyi Hall",
+      "mode": "bake",
+      "vertices": 4180,
+      "triangles": 1546
+    },
+    {
+      "name": "East entrance",
+      "mode": "bake",
+      "vertices": 198,
+      "triangles": 144
+    },
+    {
+      "name": "Stadium and courts",
+      "mode": "bake",
+      "vertices": 53959,
+      "triangles": 20190
+    },
+    {
+      "name": "Street furniture",
+      "mode": "bake",
+      "vertices": 19770,
+      "triangles": 9587
+    },
+    {
+      "name": "Scale figures",
+      "mode": "bake",
+      "vertices": 47736,
+      "triangles": 15912
+    },
+    {
+      "name": "Information Centre | garden lawns",
+      "mode": "bake",
+      "vertices": 12,
+      "triangles": 4
+    },
+    {
+      "name": "Boya approach paving",
+      "mode": "bake",
+      "vertices": 1536,
+      "triangles": 624
+    },
+    {
+      "name": "Information Centre - north facade",
+      "mode": "tower",
+      "vertices": 63340,
+      "triangles": 30888
+    },
+    {
+      "name": "Information Centre | roof",
+      "mode": "aerial",
+      "vertices": 31900,
+      "triangles": 16784
+    },
+    {
+      "name": "East entrance | gates",
+      "mode": "aerial",
+      "vertices": 30062,
+      "triangles": 15524
+    },
+    {
+      "name": "Gehu Gymnasium | crown",
+      "mode": "aerial",
+      "vertices": 28468,
+      "triangles": 15384
+    },
+    {
+      "name": "Academic buildings | details",
+      "mode": "aerial",
+      "vertices": 26046,
+      "triangles": 13050
+    },
+    {
+      "name": "Campus roof lettering",
+      "mode": "sign",
+      "vertices": 180,
+      "triangles": 90
+    },
+    {
+      "name": "Boya entrance 1",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 1 - facade",
+      "mode": "court",
+      "vertices": 9840,
+      "triangles": 4920
+    },
+    {
+      "name": "Boya court 1 - stair flights",
+      "mode": "court",
+      "vertices": 6448,
+      "triangles": 3224,
+      "range": 115
+    },
+    {
+      "name": "Boya court 1 - fittings",
+      "mode": "court",
+      "vertices": 14448,
+      "triangles": 7224,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 1",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 2",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 2 - facade",
+      "mode": "court",
+      "vertices": 9840,
+      "triangles": 4920
+    },
+    {
+      "name": "Boya court 2 - stair flights",
+      "mode": "court",
+      "vertices": 6448,
+      "triangles": 3224,
+      "range": 115
+    },
+    {
+      "name": "Boya court 2 - fittings",
+      "mode": "court",
+      "vertices": 14448,
+      "triangles": 7224,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 2",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 3",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 3 - facade",
+      "mode": "court",
+      "vertices": 9840,
+      "triangles": 4920
+    },
+    {
+      "name": "Boya court 3 - stair flights",
+      "mode": "court",
+      "vertices": 6416,
+      "triangles": 3208,
+      "range": 115
+    },
+    {
+      "name": "Boya court 3 - fittings",
+      "mode": "court",
+      "vertices": 14448,
+      "triangles": 7224,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 3",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 4",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 4 - facade",
+      "mode": "court",
+      "vertices": 9840,
+      "triangles": 4920
+    },
+    {
+      "name": "Boya court 4 - stair flights",
+      "mode": "court",
+      "vertices": 6416,
+      "triangles": 3208,
+      "range": 115
+    },
+    {
+      "name": "Boya court 4 - fittings",
+      "mode": "court",
+      "vertices": 14448,
+      "triangles": 7224,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 4",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 5",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 5 - facade",
+      "mode": "court",
+      "vertices": 9432,
+      "triangles": 4716
+    },
+    {
+      "name": "Boya court 5 - stair flights",
+      "mode": "court",
+      "vertices": 6160,
+      "triangles": 3080,
+      "range": 115
+    },
+    {
+      "name": "Boya court 5 - fittings",
+      "mode": "court",
+      "vertices": 13656,
+      "triangles": 6828,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 5",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 6",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 6 - facade",
+      "mode": "court",
+      "vertices": 9840,
+      "triangles": 4920
+    },
+    {
+      "name": "Boya court 6 - stair flights",
+      "mode": "court",
+      "vertices": 6448,
+      "triangles": 3224,
+      "range": 115
+    },
+    {
+      "name": "Boya court 6 - fittings",
+      "mode": "court",
+      "vertices": 14448,
+      "triangles": 7224,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 6",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 7",
+      "mode": "door",
+      "vertices": 11512,
+      "triangles": 5756
+    },
+    {
+      "name": "Boya court 7 - facade",
+      "mode": "court",
+      "vertices": 9432,
+      "triangles": 4716
+    },
+    {
+      "name": "Boya court 7 - stair flights",
+      "mode": "court",
+      "vertices": 6128,
+      "triangles": 3064,
+      "range": 115
+    },
+    {
+      "name": "Boya court 7 - fittings",
+      "mode": "court",
+      "vertices": 13656,
+      "triangles": 6828,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 7",
+      "mode": "rail",
+      "vertices": 284,
+      "triangles": 142
+    },
+    {
+      "name": "Boya entrance 8",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 8 - facade",
+      "mode": "court",
+      "vertices": 10743,
+      "triangles": 5372
+    },
+    {
+      "name": "Boya court 8 - stair flights",
+      "mode": "court",
+      "vertices": 7088,
+      "triangles": 3544,
+      "range": 115
+    },
+    {
+      "name": "Boya court 8 - fittings",
+      "mode": "court",
+      "vertices": 15852,
+      "triangles": 7926,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 8",
+      "mode": "rail",
+      "vertices": 316,
+      "triangles": 158
+    },
+    {
+      "name": "Boya entrance 9",
+      "mode": "door",
+      "vertices": 7848,
+      "triangles": 3924
+    },
+    {
+      "name": "Boya court 9 - facade",
+      "mode": "court",
+      "vertices": 15136,
+      "triangles": 7568
+    },
+    {
+      "name": "Boya court 9 - stair flights",
+      "mode": "court",
+      "vertices": 10168,
+      "triangles": 5084,
+      "range": 115
+    },
+    {
+      "name": "Boya court 9 - fittings",
+      "mode": "court",
+      "vertices": 21804,
+      "triangles": 10902,
+      "range": 44
+    },
+    {
+      "name": "Boya rail 9",
+      "mode": "rail",
+      "vertices": 368,
+      "triangles": 184
+    },
+    {
+      "name": "Boya entrance 10",
+      "mode": "door",
+      "vertices": 16832,
+      "triangles": 8416
+    },
+    {
+      "name": "Boya rail 10",
+      "mode": "rail",
+      "vertices": 20,
+      "triangles": 10
+    },
+    {
+      "name": "Boya entrance 11",
+      "mode": "door",
+      "vertices": 16832,
+      "triangles": 8416
+    },
+    {
+      "name": "Boya rail 11",
+      "mode": "rail",
+      "vertices": 20,
+      "triangles": 10
+    },
+    {
+      "name": "Boya entrance 12",
+      "mode": "door",
+      "vertices": 1656,
+      "triangles": 828
+    },
+    {
+      "name": "Boya entrance 13",
+      "mode": "door",
+      "vertices": 1656,
+      "triangles": 828
+    },
+    {
+      "name": "Graduates",
+      "mode": "statue",
+      "vertices": 164203,
+      "triangles": 64825
+    },
+    {
+      "name": "Gehu - Big horned bull",
+      "mode": "statue",
+      "vertices": 14908,
+      "triangles": 25432
+    },
+    {
+      "name": "Canopy -3_-1",
+      "mode": "tree",
+      "vertices": 72,
+      "triangles": 36
+    },
+    {
+      "name": "Canopy -3_0",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy -3_1",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy -3_2",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy -2_2",
+      "mode": "tree",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Canopy -2_1",
+      "mode": "tree",
+      "vertices": 600,
+      "triangles": 300
+    },
+    {
+      "name": "Canopy -1_1",
+      "mode": "tree",
+      "vertices": 696,
+      "triangles": 348
+    },
+    {
+      "name": "Canopy -4_4",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy -4_5",
+      "mode": "tree",
+      "vertices": 456,
+      "triangles": 228
+    },
+    {
+      "name": "Canopy -4_6",
+      "mode": "tree",
+      "vertices": 408,
+      "triangles": 204
+    },
+    {
+      "name": "Canopy -3_6",
+      "mode": "tree",
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Canopy -4_7",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy -5_7",
+      "mode": "tree",
+      "vertices": 72,
+      "triangles": 36
+    },
+    {
+      "name": "Canopy -4_8",
+      "mode": "tree",
+      "vertices": 96,
+      "triangles": 48
+    },
+    {
+      "name": "Canopy -3_9",
+      "mode": "tree",
+      "vertices": 336,
+      "triangles": 168
+    },
+    {
+      "name": "Canopy -3_10",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy -2_10",
+      "mode": "tree",
+      "vertices": 192,
+      "triangles": 96
+    },
+    {
+      "name": "Canopy -2_9",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy -1_9",
+      "mode": "tree",
+      "vertices": 504,
+      "triangles": 252
+    },
+    {
+      "name": "Canopy 0_9",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy 0_10",
+      "mode": "tree",
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "Canopy 1_10",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy 2_10",
+      "mode": "tree",
+      "vertices": 240,
+      "triangles": 120
+    },
+    {
+      "name": "Canopy 3_10",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy 4_10",
+      "mode": "tree",
+      "vertices": 288,
+      "triangles": 144
+    },
+    {
+      "name": "Canopy 5_10",
+      "mode": "tree",
+      "vertices": 192,
+      "triangles": 96
+    },
+    {
+      "name": "Canopy 5_1",
+      "mode": "tree",
+      "vertices": 1224,
+      "triangles": 612
+    },
+    {
+      "name": "Canopy 5_2",
+      "mode": "tree",
+      "vertices": 1296,
+      "triangles": 648
+    },
+    {
+      "name": "Canopy 5_3",
+      "mode": "tree",
+      "vertices": 1080,
+      "triangles": 540
+    },
+    {
+      "name": "Canopy 6_3",
+      "mode": "tree",
+      "vertices": 240,
+      "triangles": 120
+    },
+    {
+      "name": "Canopy 7_3",
+      "mode": "tree",
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "Canopy 5_4",
+      "mode": "tree",
+      "vertices": 1488,
+      "triangles": 744
+    },
+    {
+      "name": "Canopy 6_4",
+      "mode": "tree",
+      "vertices": 240,
+      "triangles": 120
+    },
+    {
+      "name": "Canopy 7_4",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy -1_5",
+      "mode": "tree",
+      "vertices": 1512,
+      "triangles": 756
+    },
+    {
+      "name": "Canopy 0_5",
+      "mode": "tree",
+      "vertices": 576,
+      "triangles": 288
+    },
+    {
+      "name": "Canopy 0_6",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy -1_6",
+      "mode": "tree",
+      "vertices": 2064,
+      "triangles": 1032
+    },
+    {
+      "name": "Canopy -1_7",
+      "mode": "tree",
+      "vertices": 2232,
+      "triangles": 1116
+    },
+    {
+      "name": "Canopy -1_8",
+      "mode": "tree",
+      "vertices": 1176,
+      "triangles": 588
+    },
+    {
+      "name": "Canopy 0_8",
+      "mode": "tree",
+      "vertices": 432,
+      "triangles": 216
+    },
+    {
+      "name": "Canopy -4_-2",
+      "mode": "tree",
+      "vertices": 1560,
+      "triangles": 780
+    },
+    {
+      "name": "Canopy -3_-2",
+      "mode": "tree",
+      "vertices": 648,
+      "triangles": 324
+    },
+    {
+      "name": "Canopy -4_-3",
+      "mode": "tree",
+      "vertices": 600,
+      "triangles": 300
+    },
+    {
+      "name": "Canopy -3_-3",
+      "mode": "tree",
+      "vertices": 264,
+      "triangles": 132
+    },
+    {
+      "name": "Canopy -2_8",
+      "mode": "tree",
+      "vertices": 1560,
+      "triangles": 780
+    },
+    {
+      "name": "Canopy 6_9",
+      "mode": "tree",
+      "vertices": 1608,
+      "triangles": 804
+    },
+    {
+      "name": "Canopy 7_9",
+      "mode": "tree",
+      "vertices": 624,
+      "triangles": 312
+    },
+    {
+      "name": "Canopy 5_9",
+      "mode": "tree",
+      "vertices": 1104,
+      "triangles": 552
+    },
+    {
+      "name": "Canopy 6_-1",
+      "mode": "tree",
+      "vertices": 1008,
+      "triangles": 504
+    },
+    {
+      "name": "Canopy 5_-1",
+      "mode": "tree",
+      "vertices": 576,
+      "triangles": 288
+    },
+    {
+      "name": "Canopy -2_7",
+      "mode": "tree",
+      "vertices": 192,
+      "triangles": 96
+    },
+    {
+      "name": "Canopy 0_-2",
+      "mode": "tree",
+      "vertices": 168,
+      "triangles": 84
+    },
+    {
+      "name": "Canopy 1_-2",
+      "mode": "tree",
+      "vertices": 1824,
+      "triangles": 912
+    },
+    {
+      "name": "Canopy 1_-3",
+      "mode": "tree",
+      "vertices": 888,
+      "triangles": 444
+    },
+    {
+      "name": "Canopy 6_1",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy 7_1",
+      "mode": "tree",
+      "vertices": 240,
+      "triangles": 120
+    },
+    {
+      "name": "Canopy 7_5",
+      "mode": "tree",
+      "vertices": 600,
+      "triangles": 300
+    },
+    {
+      "name": "Canopy -5_0",
+      "mode": "tree",
+      "vertices": 240,
+      "triangles": 120
+    },
+    {
+      "name": "Canopy -5_1",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy -5_2",
+      "mode": "tree",
+      "vertices": 168,
+      "triangles": 84
+    },
+    {
+      "name": "Canopy -4_2",
+      "mode": "tree",
+      "vertices": 168,
+      "triangles": 84
+    },
+    {
+      "name": "Canopy -3_4",
+      "mode": "tree",
+      "vertices": 504,
+      "triangles": 252
+    },
+    {
+      "name": "Canopy -3_5",
+      "mode": "tree",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Canopy -2_5",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy -1_-1",
+      "mode": "tree",
+      "vertices": 432,
+      "triangles": 216
+    },
+    {
+      "name": "Canopy -3_3",
+      "mode": "tree",
+      "vertices": 288,
+      "triangles": 144
+    },
+    {
+      "name": "Canopy -2_3",
+      "mode": "tree",
+      "vertices": 648,
+      "triangles": 324
+    },
+    {
+      "name": "Canopy -4_0",
+      "mode": "tree",
+      "vertices": 600,
+      "triangles": 300
+    },
+    {
+      "name": "Canopy 6_5",
+      "mode": "tree",
+      "vertices": 384,
+      "triangles": 192
+    },
+    {
+      "name": "Canopy 5_5",
+      "mode": "tree",
+      "vertices": 864,
+      "triangles": 432
+    },
+    {
+      "name": "Canopy 3_-3",
+      "mode": "tree",
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Canopy 2_-4",
+      "mode": "tree",
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Canopy 2_-3",
+      "mode": "tree",
+      "vertices": 336,
+      "triangles": 168
+    },
+    {
+      "name": "Canopy 2_-2",
+      "mode": "tree",
+      "vertices": 1944,
+      "triangles": 972
+    },
+    {
+      "name": "Canopy 2_-1",
+      "mode": "tree",
+      "vertices": 672,
+      "triangles": 336
+    },
+    {
+      "name": "Canopy 1_-1",
+      "mode": "tree",
+      "vertices": 1392,
+      "triangles": 696
+    },
+    {
+      "name": "Canopy 1_0",
+      "mode": "tree",
+      "vertices": 2784,
+      "triangles": 1392
+    },
+    {
+      "name": "Canopy 0_0",
+      "mode": "tree",
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "Canopy 0_1",
+      "mode": "tree",
+      "vertices": 1752,
+      "triangles": 876
+    },
+    {
+      "name": "Canopy -1_2",
+      "mode": "tree",
+      "vertices": 1560,
+      "triangles": 780
+    },
+    {
+      "name": "Canopy -1_3",
+      "mode": "tree",
+      "vertices": 1776,
+      "triangles": 888
+    },
+    {
+      "name": "Canopy -2_4",
+      "mode": "tree",
+      "vertices": 336,
+      "triangles": 168
+    },
+    {
+      "name": "Canopy -2_6",
+      "mode": "tree",
+      "vertices": 96,
+      "triangles": 48
+    },
+    {
+      "name": "Canopy -3_8",
+      "mode": "tree",
+      "vertices": 96,
+      "triangles": 48
+    },
+    {
+      "name": "Canopy -4_9",
+      "mode": "tree",
+      "vertices": 624,
+      "triangles": 312
+    },
+    {
+      "name": "Canopy -5_3",
+      "mode": "tree",
+      "vertices": 48,
+      "triangles": 24
+    },
+    {
+      "name": "Canopy -4_3",
+      "mode": "tree",
+      "vertices": 144,
+      "triangles": 72
+    },
+    {
+      "name": "Canopy -4_-1",
+      "mode": "tree",
+      "vertices": 96,
+      "triangles": 48
+    },
+    {
+      "name": "Canopy -4_1",
+      "mode": "tree",
+      "vertices": 48,
+      "triangles": 24
+    },
+    {
+      "name": "Canopy 5_0",
+      "mode": "tree",
+      "vertices": 864,
+      "triangles": 432
+    },
+    {
+      "name": "Canopy 5_6",
+      "mode": "tree",
+      "vertices": 744,
+      "triangles": 372
+    },
+    {
+      "name": "Canopy 5_7",
+      "mode": "tree",
+      "vertices": 936,
+      "triangles": 468
+    },
+    {
+      "name": "Canopy 1_8",
+      "mode": "tree",
+      "vertices": 1560,
+      "triangles": 780
+    },
+    {
+      "name": "Canopy 2_8",
+      "mode": "tree",
+      "vertices": 1368,
+      "triangles": 684
+    },
+    {
+      "name": "Canopy 3_8",
+      "mode": "tree",
+      "vertices": 1344,
+      "triangles": 672
+    },
+    {
+      "name": "Canopy 4_8",
+      "mode": "tree",
+      "vertices": 1416,
+      "triangles": 708
+    },
+    {
+      "name": "Canopy 5_8",
+      "mode": "tree",
+      "vertices": 504,
+      "triangles": 252
+    },
+    {
+      "name": "Canopy 6_8",
+      "mode": "tree",
+      "vertices": 576,
+      "triangles": 288
+    },
+    {
+      "name": "Canopy 7_8",
+      "mode": "tree",
+      "vertices": 384,
+      "triangles": 192
+    },
+    {
+      "name": "Canopy 1_9",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy 2_9",
+      "mode": "tree",
+      "vertices": 576,
+      "triangles": 288
+    },
+    {
+      "name": "Canopy 3_9",
+      "mode": "tree",
+      "vertices": 552,
+      "triangles": 276
+    },
+    {
+      "name": "Canopy 4_9",
+      "mode": "tree",
+      "vertices": 720,
+      "triangles": 360
+    },
+    {
+      "name": "Canopy 1_-4",
+      "mode": "tree",
+      "vertices": 24,
+      "triangles": 12
+    },
+    {
+      "name": "Canopy 3_-2",
+      "mode": "tree",
+      "vertices": 1248,
+      "triangles": 624
+    },
+    {
+      "name": "Canopy 4_-2",
+      "mode": "tree",
+      "vertices": 216,
+      "triangles": 108
+    },
+    {
+      "name": "Canopy 4_-1",
+      "mode": "tree",
+      "vertices": 1152,
+      "triangles": 576
+    },
+    {
+      "name": "Canopy 7_-1",
+      "mode": "tree",
+      "vertices": 432,
+      "triangles": 216
+    },
+    {
+      "name": "Canopy 5_-3",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy 5_-2",
+      "mode": "tree",
+      "vertices": 312,
+      "triangles": 156
+    },
+    {
+      "name": "Canopy 4_0",
+      "mode": "tree",
+      "vertices": 600,
+      "triangles": 300
+    },
+    {
+      "name": "Canopy 4_1",
+      "mode": "tree",
+      "vertices": 672,
+      "triangles": 336
+    },
+    {
+      "name": "Canopy 4_2",
+      "mode": "tree",
+      "vertices": 912,
+      "triangles": 456
+    },
+    {
+      "name": "Canopy 4_3",
+      "mode": "tree",
+      "vertices": 1176,
+      "triangles": 588
+    },
+    {
+      "name": "Canopy 4_4",
+      "mode": "tree",
+      "vertices": 1272,
+      "triangles": 636
+    },
+    {
+      "name": "Canopy 4_5",
+      "mode": "tree",
+      "vertices": 1872,
+      "triangles": 936
+    },
+    {
+      "name": "Canopy 4_6",
+      "mode": "tree",
+      "vertices": 1344,
+      "triangles": 672
+    },
+    {
+      "name": "Canopy 4_7",
+      "mode": "tree",
+      "vertices": 1296,
+      "triangles": 648
+    },
+    {
+      "name": "Canopy -5_9",
+      "mode": "tree",
+      "vertices": 192,
+      "triangles": 96
+    },
+    {
+      "name": "Canopy 3_-1",
+      "mode": "tree",
+      "vertices": 504,
+      "triangles": 252
+    },
+    {
+      "name": "Canopy 1_6",
+      "mode": "tree",
+      "vertices": 672,
+      "triangles": 336
+    },
+    {
+      "name": "Canopy 1_5",
+      "mode": "tree",
+      "vertices": 528,
+      "triangles": 264
+    },
+    {
+      "name": "Canopy -1_4",
+      "mode": "tree",
+      "vertices": 552,
+      "triangles": 276
+    },
+    {
+      "name": "Canopy 1_7",
+      "mode": "tree",
+      "vertices": 816,
+      "triangles": 408
+    },
+    {
+      "name": "Canopy 0_7",
+      "mode": "tree",
+      "vertices": 72,
+      "triangles": 36
+    },
+    {
+      "name": "Canopy 0_4",
+      "mode": "tree",
+      "vertices": 1080,
+      "triangles": 540
+    },
+    {
+      "name": "Canopy 2_0",
+      "mode": "tree",
+      "vertices": 480,
+      "triangles": 240
+    },
+    {
+      "name": "Canopy 2_1",
+      "mode": "tree",
+      "vertices": 720,
+      "triangles": 360
+    },
+    {
+      "name": "Canopy 3_0",
+      "mode": "tree",
+      "vertices": 696,
+      "triangles": 348
+    },
+    {
+      "name": "Canopy 3_1",
+      "mode": "tree",
+      "vertices": 384,
+      "triangles": 192
+    },
+    {
+      "name": "Canopy 2_2",
+      "mode": "tree",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Canopy 3_2",
+      "mode": "tree",
+      "vertices": 456,
+      "triangles": 228
+    },
+    {
+      "name": "Canopy 2_3",
+      "mode": "tree",
+      "vertices": 1656,
+      "triangles": 828
+    },
+    {
+      "name": "Canopy 3_3",
+      "mode": "tree",
+      "vertices": 744,
+      "triangles": 372
+    },
+    {
+      "name": "Canopy 1_2",
+      "mode": "tree",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Canopy 1_3",
+      "mode": "tree",
+      "vertices": 1848,
+      "triangles": 924
+    },
+    {
+      "name": "Canopy 1_4",
+      "mode": "tree",
+      "vertices": 1176,
+      "triangles": 588
+    },
+    {
+      "name": "Canopy 2_4",
+      "mode": "tree",
+      "vertices": 360,
+      "triangles": 180
+    },
+    {
+      "name": "Canopy 0_3",
+      "mode": "tree",
+      "vertices": 1656,
+      "triangles": 828
+    },
+    {
+      "name": "Canopy 1_1",
+      "mode": "tree",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Canopy 0_2",
+      "mode": "tree",
+      "vertices": 1008,
+      "triangles": 504
+    },
+    {
+      "name": "Canopy 2_6",
+      "mode": "tree",
+      "vertices": 1248,
+      "triangles": 624
+    },
+    {
+      "name": "Canopy 2_7",
+      "mode": "tree",
+      "vertices": 792,
+      "triangles": 396
+    },
+    {
+      "name": "Canopy 3_6",
+      "mode": "tree",
+      "vertices": 1032,
+      "triangles": 516
+    },
+    {
+      "name": "Canopy 3_7",
+      "mode": "tree",
+      "vertices": 672,
+      "triangles": 336
+    },
+    {
+      "name": "Canopy 3_4",
+      "mode": "tree",
+      "vertices": 120,
+      "triangles": 60
+    },
+    {
+      "name": "Canopy 3_5",
+      "mode": "tree",
+      "vertices": 1200,
+      "triangles": 600
+    },
+    {
+      "name": "Eyes",
+      "mode": "student",
+      "vertices": 1410,
+      "triangles": 2172
+    },
+    {
+      "name": "Head",
+      "mode": "student",
+      "vertices": 11857,
+      "triangles": 19876
+    },
+    {
+      "name": "Lucky leaf",
+      "mode": "student",
+      "vertices": 156,
+      "triangles": 216
+    },
+    {
+      "name": "Daypack",
+      "mode": "student",
+      "vertices": 5711,
+      "triangles": 8926
+    },
+    {
+      "name": "Left knuckles",
+      "mode": "student",
+      "vertices": 436,
+      "triangles": 608
+    },
+    {
+      "name": "Left hand",
+      "mode": "student",
+      "vertices": 256,
+      "triangles": 404
+    },
+    {
+      "name": "Left elbow",
+      "mode": "student",
+      "vertices": 1240,
+      "triangles": 2254
+    },
+    {
+      "name": "Left shoulder",
+      "mode": "student",
+      "vertices": 1246,
+      "triangles": 2334
+    },
+    {
+      "name": "Right knuckles",
+      "mode": "student",
+      "vertices": 436,
+      "triangles": 608
+    },
+    {
+      "name": "Right hand",
+      "mode": "student",
+      "vertices": 256,
+      "triangles": 404
+    },
+    {
+      "name": "Right elbow",
+      "mode": "student",
+      "vertices": 1044,
+      "triangles": 1970
+    },
+    {
+      "name": "Right shoulder",
+      "mode": "student",
+      "vertices": 1246,
+      "triangles": 2334
+    },
+    {
+      "name": "Chest",
+      "mode": "student",
+      "vertices": 6124,
+      "triangles": 10544
+    },
+    {
+      "name": "Left ankle",
+      "mode": "student",
+      "vertices": 2252,
+      "triangles": 3952
+    },
+    {
+      "name": "Left knee",
+      "mode": "student",
+      "vertices": 1260,
+      "triangles": 2310
+    },
+    {
+      "name": "Left hip",
+      "mode": "student",
+      "vertices": 1049,
+      "triangles": 1902
+    },
+    {
+      "name": "Right ankle",
+      "mode": "student",
+      "vertices": 2252,
+      "triangles": 3952
+    },
+    {
+      "name": "Right knee",
+      "mode": "student",
+      "vertices": 1260,
+      "triangles": 2310
+    },
+    {
+      "name": "Right hip",
+      "mode": "student",
+      "vertices": 1049,
+      "triangles": 1902
+    },
+    {
+      "name": "Pelvis",
+      "mode": "student",
+      "vertices": 224,
+      "triangles": 444
+    },
+    {
+      "name": "Visitor close 0",
+      "mode": "visitor",
+      "vertices": 22114,
+      "triangles": 36408
+    },
+    {
+      "name": "Visitor close 1",
+      "mode": "visitor",
+      "vertices": 22720,
+      "triangles": 37892
+    },
+    {
+      "name": "Visitor close 2",
+      "mode": "visitor",
+      "vertices": 22775,
+      "triangles": 37836
+    },
+    {
+      "name": "Visitor close 3",
+      "mode": "visitor",
+      "vertices": 22008,
+      "triangles": 36756
+    },
+    {
+      "name": "Visitor close 4",
+      "mode": "visitor",
+      "vertices": 23487,
+      "triangles": 38972
+    },
+    {
+      "name": "Visitor close 5",
+      "mode": "visitor",
+      "vertices": 22008,
+      "triangles": 36756
+    },
+    {
+      "name": "Visitor close 6",
+      "mode": "visitor",
+      "vertices": 22114,
+      "triangles": 36408
+    },
+    {
+      "name": "Visitor close 7",
+      "mode": "visitor",
+      "vertices": 22720,
+      "triangles": 37892
+    },
+    {
+      "name": "Library south - entrance",
+      "mode": "detail",
+      "vertices": 3704,
+      "triangles": 1852,
+      "range": 175
+    },
+    {
+      "name": "Library south - fittings",
+      "mode": "detail",
+      "vertices": 4560,
+      "triangles": 3288,
+      "range": 68
+    },
+    {
+      "name": "Library south - canopy",
+      "mode": "detail",
+      "vertices": 4056,
+      "triangles": 2028,
+      "range": 225
+    },
+    {
+      "name": "Library south - curtain wall",
+      "mode": "detail",
+      "vertices": 15056,
+      "triangles": 7528,
+      "range": 180
+    },
+    {
+      "name": "Library south - stairs",
+      "mode": "detail",
+      "vertices": 1800,
+      "triangles": 1376,
+      "range": 115
+    },
+    {
+      "name": "WENSI BRIDGE",
+      "mode": "detail",
+      "vertices": 21752,
+      "triangles": 12420,
+      "range": 185
+    },
+    {
+      "name": "WENHENG BRIDGE",
+      "mode": "detail",
+      "vertices": 21752,
+      "triangles": 12420,
+      "range": 185
+    },
+    {
+      "name": "WENHUI BRIDGE",
+      "mode": "detail",
+      "vertices": 21752,
+      "triangles": 12420,
+      "range": 185
+    },
+    {
+      "name": "WENZAI BRIDGE",
+      "mode": "detail",
+      "vertices": 21752,
+      "triangles": 12420,
+      "range": 185
+    },
+    {
+      "name": "Canal landings 246",
+      "mode": "detail",
+      "vertices": 2488,
+      "triangles": 1280,
+      "range": 135
+    },
+    {
+      "name": "Canal landings 325",
+      "mode": "detail",
+      "vertices": 2488,
+      "triangles": 1280,
+      "range": 135
+    },
+    {
+      "name": "Canal landings 455",
+      "mode": "detail",
+      "vertices": 2488,
+      "triangles": 1280,
+      "range": 135
+    },
+    {
+      "name": "Canal landings 536",
+      "mode": "detail",
+      "vertices": 2488,
+      "triangles": 1280,
+      "range": 135
+    },
+    {
+      "name": "East monument - stone and relief",
+      "mode": "detail",
+      "vertices": 5304,
+      "triangles": 2652,
+      "range": 126
+    },
+    {
+      "name": "East monument - parterre",
+      "mode": "detail",
+      "vertices": 6336,
+      "triangles": 3168,
+      "range": 62
+    },
+    {
+      "name": "East entrance - forecourt",
+      "mode": "detail",
+      "vertices": 1956,
+      "triangles": 978,
+      "range": 118
+    },
+    {
+      "name": "East entrance - avenue planters",
+      "mode": "detail",
+      "vertices": 31776,
+      "triangles": 15888,
+      "range": 84
+    },
+    {
+      "name": "East shelter north",
+      "mode": "detail",
+      "vertices": 5692,
+      "triangles": 2976,
+      "range": 110
+    },
+    {
+      "name": "East shelter south",
+      "mode": "detail",
+      "vertices": 5692,
+      "triangles": 2976,
+      "range": 110
+    },
+    {
+      "name": "East entrance - campus display",
+      "mode": "detail",
+      "vertices": 468,
+      "triangles": 234,
+      "range": 188
+    },
+    {
+      "name": "Library south - seats",
+      "mode": "detail",
+      "vertices": 5808,
+      "triangles": 2904,
+      "range": 95
+    },
+    {
+      "name": "Library south - seat fasteners",
+      "mode": "detail",
+      "vertices": 1536,
+      "triangles": 768,
+      "range": 28
+    },
+    {
+      "name": "Library south - turf",
+      "mode": "detail",
+      "vertices": 31920,
+      "triangles": 7980,
+      "range": 39
+    },
+    {
+      "name": "Library south - clover",
+      "mode": "detail",
+      "vertices": 1848,
+      "triangles": 924,
+      "range": 30
+    },
+    {
+      "name": "Library east - seats",
+      "mode": "detail",
+      "vertices": 5712,
+      "triangles": 2856,
+      "range": 95
+    },
+    {
+      "name": "Library east - seat fasteners",
+      "mode": "detail",
+      "vertices": 1536,
+      "triangles": 768,
+      "range": 28
+    },
+    {
+      "name": "Library east - turf",
+      "mode": "detail",
+      "vertices": 22016,
+      "triangles": 5504,
+      "range": 39
+    },
+    {
+      "name": "Library east - clover",
+      "mode": "detail",
+      "vertices": 1848,
+      "triangles": 924,
+      "range": 30
+    },
+    {
+      "name": "Visitor distant 0",
+      "mode": "detail",
+      "vertices": 974,
+      "triangles": 1008,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 1",
+      "mode": "detail",
+      "vertices": 974,
+      "triangles": 1008,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 2",
+      "mode": "detail",
+      "vertices": 911,
+      "triangles": 928,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 3",
+      "mode": "detail",
+      "vertices": 911,
+      "triangles": 928,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 4",
+      "mode": "detail",
+      "vertices": 974,
+      "triangles": 1008,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 5",
+      "mode": "detail",
+      "vertices": 911,
+      "triangles": 928,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 6",
+      "mode": "detail",
+      "vertices": 974,
+      "triangles": 1008,
+      "range": 140
+    },
+    {
+      "name": "Visitor distant 7",
+      "mode": "detail",
+      "vertices": 974,
+      "triangles": 1008,
+      "range": 140
+    },
+    {
+      "name": "Portrait Eyes",
+      "mode": "portrait",
+      "vertices": 4876,
+      "triangles": 8520
+    },
+    {
+      "name": "Portrait Head",
+      "mode": "portrait",
+      "vertices": 55157,
+      "triangles": 93060
+    }
+  ]
+}

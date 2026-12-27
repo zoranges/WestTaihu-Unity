@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>铃响之前 · 西太湖刻印试验场</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081621;color:#f1f8f6;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif;min-height:100svh;display:grid;place-items:center;background-image:radial-gradient(ellipse at 45% 0,#20464f,transparent 66%),linear-gradient(140deg,#122636,#07131e)}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;border:0;background:none;padding:0}button:focus-visible{outline:3px solid #f4c57a;outline-offset:4px}
+#app{width:min(1100px,94%);margin:28px auto}header,footer,.bar,.tools,.flex{display:flex;align-items:center;justify-content:space-between;gap:14px}header{margin-bottom:19px;font-size:14px;color:#afc6ca;letter-spacing:1px}header b{font-size:19px;color:#e9fffb;letter-spacing:3px}#count{color:#ffdca0;font-variant-numeric:tabular-nums}#shell{position:relative;isolation:isolate;overflow:hidden;border:1px solid #486370;border-radius:23px;background:#0c202d;box-shadow:0 30px 70px #0004}
+.sky{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}#shell:before{content:"";position:absolute;inset:0;background:linear-gradient(#031726a6 3%,#08243a92 34%,#081a26ed 95%);z-index:-1}
+#pane{padding:clamp(20px,4vw,52px)}.step{font-size:13px;letter-spacing:.15em;color:#95e4dc;font-weight:bold;display:flex;align-items:center;gap:14px}
+.step:before{content:"";width:30px;height:2px;background:currentColor}
+h1{font-size:clamp(30px,4vw,47px);margin:9px 0 4px;letter-spacing:.06em;line-height:1.22}p{margin:0;color:#cadae0}em{font-style:normal;color:#ffda96}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:30px 0 23px}.card{background:linear-gradient(165deg,color-mix(in srgb,var(--c) 15%,#102336),#0b1c2a 75%);border:1px solid color-mix(in srgb,var(--c) 45%,#233947);border-radius:14px;position:relative;overflow:hidden;text-align:left;padding:23px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--c)}
+.card svg{align-self:center;width:120px;color:var(--c);filter:drop-shadow(0 3px 14px color-mix(in srgb,var(--c) 32%,transparent));margin:10px auto 18px}
+.card strong{font-size:24px;letter-spacing:2px}.card .code{color:var(--c);font:600 13px/1.4 monospace;letter-spacing:.06em}.card p{font-size:15px;margin:8px 0 23px;line-height:1.65}.card .take{border-top:1px solid #ffffff20;padding-top:12px;margin-top:auto;color:var(--c);display:flex;justify-content:space-between;width:100%;font-weight:bold}
+.bar{color:#acc4cc;font-size:14px}.bare{color:#fff;text-decoration:underline;text-underline-offset:5px;padding:4px}footer{color:#95b2be;font-size:13px;margin:19px 5px 0}
+.primary{border:none;background:#ffcf81;color:#241d15;font-weight:bold;padding:12px 22px;border-radius:9px}.primary:hover{background:#ffe0a6}
+.info{display:flex;flex-direction:column;gap:11px;max-width:650px;margin:28px 0;padding:26px;background:#091b2ce6;border-left:3px solid #ffce81;border-radius:0 12px 12px 0}.info b{color:#90e0d7}.info p{color:#e7f0f0}
+#marks{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;max-width:460px;margin:18px 0}
+#marks span{color:#8196a2;font-size:13px;text-align:center;background:#0519299c;padding:7px 2px;border-radius:7px;border:1px solid #496174}
+#marks .lit{border-color:#e3af62;color:#ffda97;background:#654c2d80}
+#shell.live:before{background:linear-gradient(#061d3199,#1334551f 52%,#051624c4)}.live #pane{padding:0}.sky{transition:transform .24s}.live.air .sky{transform:translateY(7%) scale(1.1)}.live.air #field{box-shadow:inset 0 0 48px #8ceeff88}
+#field{position:relative;height:clamp(300px,52vh,505px);touch-action:none;user-select:none;cursor:crosshair;isolation:isolate}
+.hud,.tools{background:#0b202ef5;display:flex;align-items:center;padding:13px 24px;justify-content:space-between;gap:14px}
+.hud{color:#bcd5df;font-weight:600}.hud strong{font:bold 27px/1.25 monospace;color:#ffdb94}.tools{min-height:90px}.tools small{color:#bcd5df;display:block}.tools button{border:1px solid #ffd998;min-width:126px;color:#ffdb98;background:#253240;padding:10px 15px;border-radius:10px}
+#gun{width:min(185px,22vw)}#mag{display:flex;gap:5px}#mag i{height:11px;flex:1;transform:skew(-12deg);background:#476074}#mag i.filled{background:#87ead8}#mag.hot i.filled{background:#ffcd72}
+#rail{display:none;height:12px;background:linear-gradient(90deg,#3d5265 45%,#ffca6d 45% 76%,#3d5265 76%);position:relative}
+#rail span{height:18px;top:-3px;background:#fff;width:4px;position:absolute}
+#tip{flex:1;text-align:center;color:#d7e9ea;font-size:15px}
+.bot{position:absolute;transform:translate(-50%,-50%);width:clamp(65px,11vw,121px);cursor:crosshair;user-select:none;line-height:0;color:#86edff;filter:drop-shadow(0 7px 5px #020e255e)}
+.bot.big{width:clamp(100px,17vw,183px);color:#fd8973}.bot svg{width:100%;overflow:visible}.bot.gold{color:#ffd05d;filter:drop-shadow(0 0 11px #ffc865bb)}.bot.gold:before{content:"◆";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:20px;text-shadow:1px 1px 4px #71410f}
+.bot span{display:block;width:60%;margin:6px auto 0;height:6px;border:1px solid #35404d;background:#1d3042;border-radius:2px}.bot i{display:block;height:100%;background:currentColor}.bot.hit svg{filter:brightness(2)}
+.beam{height:3px;border-radius:2px;position:absolute;transform-origin:0% 50%;background:#fff;box-shadow:0 0 8px 3px #5af3f3;pointer-events:none;animation:flash .23s forwards;z-index:3}
+#notice{pointer-events:none;position:absolute;left:50%;bottom:3%;transform:translateX(-50%);font-weight:bold;color:#ffe6a8;background:#0b192be8;padding:4px 15px;border-radius:7px;opacity:0;white-space:nowrap}
+@keyframes flash{to{opacity:0}}@media(max-width:750px){
+#app{width:96%;margin:12px auto}header{margin:0 6px 10px;font-size:12px}header b{font-size:16px}.card{padding:14px}.card svg{width:78px}.card p,.bar{font-size:14px}#cards{gap:9px;margin:17px 0}.hud,.tools{padding:10px 12px;gap:8px;font-size:13px}.tools button{min-width:78px;padding:10px}#tip{font-size:12px}footer{font-size:11px}.info{padding:18px}
+}
+@media(max-width:590px){#cards{grid-template-columns:1fr}.card{display:grid;grid-template-columns:68px 1fr;gap:0 14px;padding:14px}.card svg{grid-row:1/4;width:68px;margin:0}.card strong{font-size:19px}.card p{margin:3px 0 0;line-height:1.5}.card .take{display:none}h1{font-size:28px}#pane>p{font-size:14px}.hud strong{font-size:21px}.hud{gap:5px}.hud span{max-width:38%}.primary{padding:10px 15px}.bare{font-size:13px}footer{justify-content:center}footer span:last-child{display:none}#marks{gap:4px}#marks span{font-size:11px}.info{font-size:14px}}
+@media(max-height:520px) and (orientation:landscape){.live #field{height:calc(100svh - 127px);min-height:180px}.live .bot{width:74px}.live .bot.big{width:96px}.hud,.tools{padding:4px 18px;min-height:45px}body:has(.live) :is(header,footer){display:none}#app{margin:5px auto}#pane{padding:15px 24px}#cards{margin:10px 0}.card{padding:12px 16px}.card svg{width:45px;margin:2px}.card .take{display:none}.card p{margin:4px 0;font-size:13px}.card strong{font-size:17px}h1{font-size:24px;margin:4px 0}.info{margin:10px 0;padding:12px;font-size:13px}.bar{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style></head>
+<body>
+<div id="app"><header><b>铃响之前</b><span>西太湖　/　文思桥</span><span id="count"></span></header>
+<section id="shell">
+<svg class="sky" viewBox="0 0 1060 590" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#28587b"/><stop offset=".47" stop-color="#e7a781"/><stop offset="1" stop-color="#587e89"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#819da1"/><stop offset="1" stop-color="#205576"/></linearGradient>
+ <pattern id="rows" width="17" height="21" patternUnits="userSpaceOnUse"><rect width="17" height="21" fill="#30475a"/><rect x="3" y="4" width="10" height="13" fill="#cf9e75" opacity=".55"/></pattern>
+ <pattern id="trees" width="42" height="58" patternUnits="userSpaceOnUse"><circle cx="14" cy="26" r="15" fill="#244858"/><circle cx="37" cy="19" r="19" fill="#32515b"/><rect y="26" width="42" height="32" fill="#1d3646"/></pattern>
+</defs>
+<rect width="1060" height="590" fill="url(#sky)"/>
+<circle cx="710" cy="239" r="77" fill="#ffe6b1"/><circle cx="710" cy="239" r="89" fill="none" stroke="#ffd799" opacity=".52"/>
+<path d="M0 292 Q120 228 249 277 T500 268 T780 245 T1060 272 V381H0" fill="#425772" opacity=".5"/>
+<path fill="url(#rows)" d="M0 329V221H130V275H229V302H288V220H340V195H359V179H431V202H450V220H504V307H564V284H660V317H791V279H878V210H1012V300H1060V373H0Z"/>
+<path fill="url(#trees)" d="M0 295 H1060V365H0Z"/>
+<path fill="url(#water)" d="M0 349H1060V590H0Z"/>
+<g fill="#122e40"><path d="M0 381Q530 287 1060 381V414C882 378 845 391 803 432H775C657 348 411 348 285 432H257C216 391 178 378 0 414Z"/></g>
+<path fill="none" stroke="#9da1a0" stroke-width="5" d="M0 376Q530 282 1060 376 M0 355Q530 261 1060 355"/>
+<path fill="none" stroke="#b4aaa0" stroke-width="23" stroke-dasharray="5 30" d="M0 366Q530 272 1060 366"/>
+<path d="M508 372H552L840 590H220Z" fill="#354856"/><path d="M500 372L154 590 M560 372L906 590" stroke="#a9afa3" stroke-width="9"/>
+<path d="M528 406V590" stroke="#e8c68e" stroke-width="4" stroke-dasharray="17 22"/>
+</svg>
+<main id="pane"></main></section>
+<footer><span>独立玩法原型　·　试配刻印，挑战 18 秒守桥</span><span>支持触控与鼠标　/　空格触发技能</span></footer></div>
+<script>
+const $=id=>document.getElementById(id),pane=$('pane'),shell=$('shell');
+const colors=['#7ae3d3','#89bdfc','#ffd18b'];
+const seals=[
+ ['折光','追逐金标','击中金色无人机，子弹弹向另一架。金标触发后，1.6 秒再出现。','M21 65L39 32L53 56L79 26M62 26H79V43M27 74H73'],
+ ['踏风','空中慢瞄','点起跳，目标减速 2 秒，空中前两枪触发刻印。每 3.2 秒可跳一次。','M20 49L50 21L80 49L50 36ZM28 64L50 49L72 64M50 54V80'],
+ ['压秒','完美换弹','每 4 发换弹一次。指针进金区时点换弹，接下来两枪触发刻印。每次只可点一次。','M75 46A26 26 0 1 0 68 69M75 29V46H58M50 50L61 38M44 20H56'],
+ ['连弧','清理机群','触发时，另外两架无人机各受 1 点伤害。只剩一架时改为追加 1 点伤害。','M29 33L69 38L43 71Z M29 26a7 7 0 1 1-.1 0M69 31a7 7 0 1 1-.1 0M43 64a7 7 0 1 1-.1 0'],
+ ['破阵','专攻旗舰','触发时，命中目标再受 3 点伤害。留一次机会给最后的旗舰。','M50 18L72 39L50 81L28 39ZM50 31V65M18 48H32M68 48H82'],
+ ['余钟','争取时间','触发时追加 1 点伤害，倒计时多给 0.8 秒。每局最多延长 4 秒。','M23 68H77L68 56V44A18 18 0 0 0 32 44V56ZM45 76Q50 84 55 76M50 20V25M19 35L24 28M81 35L76 28']
+];
+const names=['万点星火','追光破阵','回声绕桥','风卷流云','长空一击','借风留时','满弦连响','一线穿心','钟声未落'];
+const hints=['等金标亮起，再用连弧同时打击多架无人机。','先拆两侧护航机，旗舰亮金标再集中火力。','先用金标多攒几秒，再稳稳收尾。','把起跳留到机群出现，空中前两枪都能打三架。','对准旗舰再跳，把空中两枪的爆发都打在它身上。','起跳后稳住准星。打中能把争取到的时间留到落地后。','完美换弹后，对两侧护航机各打一枪。','先打完一匣，抓住换弹点，再连续两枪打旗舰。','先练好换弹节奏，每次完美换弹最多能赚回 1.6 秒。'];
+let a=0,b=0,phase='pick',idx=0,collection=new Set(),best=0,loop;
+try{const saved=JSON.parse(localStorage.getItem('west-bell-v2'));if(saved){collection=new Set(saved.stamps);best=saved.best||0}}catch{}
+function tally(){$('count').textContent='集章　'+collection.size+' / 9'}
+function stamp(i){return '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor"><circle cx="50" cy="50" r="47" opacity=".35"/><circle cx="50" cy="50" r="41" stroke-width="2" stroke-dasharray="61 4"/><path d="'+seals[i][3]+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'}
+function pick(n){
+ phase='pick';shell.className='';tally();
+ pane.innerHTML='<div class="step">'+(n?'02　/　第二波结束　·　已选 '+seals[a][0]:'01　/　第一波结束　·　选择触发方式')+'</div><h1>'+(n?'给这一枪加上效果':'你想靠哪一手赢？')+'</h1><p>'+(n?'三选一，带着两枚刻印上桥。':'第一次选操作，第二次选效果。选择时倒计时暂停。')+'</p><div id="cards"></div><div class="bar"><span>下一站　·　文思桥守卫战</span>'+(n?'<button id="back" class="bare">重选第一枚</button>':'<span>每局可重选</span>')+'</div>';
+ for(let j=0;j<3;j++){
+  let i=n*3+j,s=seals[i],btn=document.createElement('button');
+  btn.className='card';btn.style.setProperty('--c',colors[j]);
+  btn.innerHTML='<span class="code">0'+(j+1)+'　/　'+s[1]+'</span>'+stamp(i)+'<strong>'+s[0]+'</strong><p>'+s[2]+'</p><span class="take">'+(n?names[3*a+j]:'选取刻印')+'<span>→</span></span>';
+  btn.onclick=()=>{if(!n){a=j;pick(1)}else{b=j;idx=3*a+b;preview()}};$('cards').append(btn);
+ }
+ if(n)$('back').onclick=()=>pick(0)
+}
+function preview(){
+ phase='ready';const s=seals[a],t=seals[3+b];
+ pane.innerHTML='<div class="step">03　/　文思桥　·　终局预演</div><h1>'+names[idx]+'</h1><p>'+hints[idx]+'</p><div class="info"><p><b>'+s[0]+'　</b>'+s[2]+'</p><p><b>'+t[0]+'　</b>'+t[2]+'</p><p>点无人机开火。<em>18 秒内</em>先清除四架侦察机，再击破旗舰和两架护航机。每 4 发自动换弹。'+(a===2?'点准金色区可提前完成。':'')+'</p></div><div class="flex"><button class="bare" id="back">重选第二枚</button><button id="go" class="primary">上桥挑战　→</button></div>';
+ $('back').onclick=()=>pick(1);$('go').onclick=start;
+}
+let bots=[],field,remaining,ammo,reload,attempted,glow,focus,hang,jump,charge,kills,shots,bonus,procs,pos,mark,notice,prev,delay,stage;
+function spawn(n){
+ stage=n;mark=0;
+ let layout=n?[[50,36,12],[21,65,3],[79,65,3]]:[[18,33,3],[60,24,3],[39,70,3],[82,59,3]];
+ bots=layout.map(([x,y,hp],i)=>{
+  const btn=document.createElement('button');
+  btn.className='bot'+(hp>4?' big':'');
+  btn.innerHTML='<svg viewBox="0 0 120 64" fill="#183147" stroke="#abc1cc" stroke-width="2"><path d="M18 18V31L45 40H75L102 31V18M9 20H28M92 20H111" stroke-width="6"/><path d="M2 13H34M86 13H118" stroke="currentColor" stroke-width="4"/><path d="M22 33L45 14H75L98 33L74 52H46Z"/><path d="M23 32H97" stroke="currentColor" stroke-width="6"/><circle cx="60" cy="33" r="25" fill="#101f34" stroke="#eae4d0" stroke-width="4"/><circle cx="60" cy="33" r="16" stroke="currentColor" stroke-width="4"/><circle cx="60" cy="33" r="9" fill="currentColor" stroke="none"/></svg><span><i></i></span>';
+  btn.onclick=e=>{e.stopPropagation();shoot(i)};
+  field.append(btn);
+  return {x,y,hp,max:hp,btn,i,flash:0};
+ });paint();
+}
+function paint(){
+ for(let t of bots){
+  if(!t.hp){t.btn.remove();continue}
+  t.btn.classList.toggle('gold',a===0&&glow<=0&&t.i===mark);
+  t.btn.setAttribute('aria-label',(mark===t.i&&a===0&&glow<=0?'金标':'')+(t.max>4?'旗舰':'无人机')+' 剩余耐久 '+t.hp);
+  t.btn.querySelector('i').style.width=(100*t.hp/t.max)+'%';
+ }
+ $('score').textContent='击破 '+kills+' / 7';
+}
+function say(s){$('notice').textContent=s;notice=1.05}
+function beam(from,to){
+ const line=document.createElement('div'),x=to[0]-from[0],y=to[1]-from[1];
+ line.className='beam';line.style.cssText='left:'+from[0]+'px;top:'+from[1]+'px;width:'+Math.hypot(x,y)+'px;transform:rotate('+Math.atan2(y,x)+'rad)';
+ field.append(line);line.addEventListener('animationend',()=>line.remove(),{once:true});
+}
+function center(t){return [t.btn.offsetLeft,t.btn.offsetTop]}
+function hit(t,dmg){
+ if(!t.hp)return;t.flash=.11;t.hp=Math.max(0,t.hp-dmg);
+ if(!t.hp)kills++;
+}
+function shoot(i){
+ if(phase!=='battle'||reload>0||delay>0||!ammo)return;
+ const t=bots[i];if(!t||!t.hp)return;
+ let proc=(a===0?glow<=0&&mark===i:a===1?hang>0&&focus>0:charge>0);
+ let others=bots.filter(u=>u.hp&&u.i!==i).sort((u,v)=>Math.hypot(u.x-t.x,u.y-t.y)-Math.hypot(v.x-t.x,v.y-t.y));
+ ammo--;shots++;
+ beam([field.clientWidth/2,field.clientHeight],center(t));
+ if(proc){
+  procs++;if(a===0)glow=1.6;if(focus>0)focus--;if(charge>0)charge--;
+  const damage=b===1?4:b===2||!others.length?2:1;
+  hit(t,damage);
+  if(b===2&&bonus<4){bonus+=.8;remaining+=.8;say('余钟　+0.8 秒')}
+  else say(seals[a][0]+' × '+seals[b+3][0]+'　·　'+(b===0?'连弧触发':'命中 '+damage+' 点'));
+  // A ricochet and an arc can strike the same target, but do not chain again.
+  if(a===0&&others.length){beam(center(t),center(others[0]));hit(others[0],1)}
+  if(b===0)for(const u of others.slice(0,2)){beam(center(t),center(u));hit(u,1)}
+ }else hit(t,1);
+ if(!bots[mark].hp||a===0&&proc){
+   let candidates=bots.filter(u=>u.hp&&u.i!==i);
+   mark=(candidates.find(u=>u.i>i)||candidates[0]||t).i
+ }
+ paint();
+ if(kills===7){finish(true);return}
+ if(kills===4&&!stage){delay=.58;say('发现旗舰　·　优先处理护航机')}
+ if(ammo===0){reload=1.15;attempted=false;charge=0}
+}
+function skill(){
+ if(phase!=='battle')return;
+ if(a===1&&jump<=0){hang=2;shell.classList.add('air');jump=3.2;focus=2;say('踏风　·　强化 2 发')}
+ if(a===2&&reload>0&&!attempted){
+  attempted=true;
+  const p=1-reload/1.15;
+  if(p>=.45&&p<=.76){ammo=4;reload=0;charge=2;say('完美换弹　·　强化 2 发')}
+  else say('错过金区　·　下次换弹再试')
+ }
+}
+function tick(now){
+ if(phase!=='battle')return;
+ const dt=Math.min(.15,(now-prev)/1000);prev=now;
+ if(!document.hidden){
+  remaining-=dt;if(remaining<=0){finish(false);return}
+  if(delay>0){delay-=dt;if(delay<=0)spawn(1)}
+  if(reload>0){reload-=dt;if(reload<=0)ammo=4}
+  if(glow>0){glow-=dt;if(glow<=0)paint()}
+  jump-=dt;hang-=dt;notice-=dt;if(hang<=0)shell.classList.remove('air');
+  pos+=dt*(hang>0?.20:1);
+  bots.forEach(t=>{
+   if(!t.hp)return;
+   t.flash-=dt;t.btn.classList.toggle('hit',t.flash>0);
+   t.btn.style.left=(t.x+Math.sin(pos*1.9+t.i*3)*7)+'%';
+   t.btn.style.top=(t.y+Math.cos(pos*2.5+t.i)*6)+'%';
+  });
+  $('time').textContent=remaining.toFixed(1)+'s';
+  $('notice').style.opacity=notice>0?1:0;
+  $('mag').style.display=reload>0?'none':'flex';
+  $('rail').style.display=reload>0?'block':'none';
+  $('pointer').style.left=(1-reload/1.15)*100+'%';
+  const hot=charge>0||hang>0&&focus>0;
+  $('ammo').textContent=reload>0?'正在换弹':hot?'强化 '+(a===1?focus:charge)+' 发':('流光　'+ammo+' / 4');
+  $('mag').classList.toggle('hot',hot);
+  for(let i=0;i<4;i++)$('mag').children[i].classList.toggle('filled',i<ammo);
+  $('skill').textContent=a===0?(glow>0?'金标 '+glow.toFixed(1)+'s':'◆ 追金标'):a===1?(jump>0?jump.toFixed(1)+' 秒':'起跳'):'换弹';
+  $('tip').textContent=a===0?'点金色目标触发'+seals[3+b][0]:a===1?(hang>0?'空中慢瞄':'起跳后点目标'):(reload>0?(attempted?'错过金区，等待装填':'指针进金区，点换弹'):'打完弹匣，抓住换弹时机');
+ }
+ loop=requestAnimationFrame(tick)
+}
+function start(){
+ phase='battle';shell.className='live';pane.innerHTML='<div class="hud"><span>'+names[idx]+'</span><strong id="time">18.0s</strong><span id="score"></span><button id="quit" class="bare">退出</button></div><div id="field"><div id="notice"></div></div><div class="tools"><div id="gun"><small id="ammo"></small><div id="mag"><i></i><i></i><i></i><i></i></div><div id="rail"><span id="pointer"></span></div></div><div id="tip"></div><button id="skill"></button></div>';
+ field=$('field');remaining=18;ammo=4;reload=jump=hang=notice=charge=kills=shots=procs=bonus=delay=pos=glow=focus=0;
+ $('quit').onclick=()=>{cancelAnimationFrame(loop);pick(0)};
+ $('skill').onclick=skill;
+ if(a===0)$('skill').disabled=true;
+ spawn(0);say('点无人机开火');prev=performance.now();tick(prev)
+}
+document.addEventListener('keydown',e=>{if(phase==='battle'&&e.code==='Space'){e.preventDefault();if(!e.repeat)skill()}});
+function finish(win){
+ phase='done';cancelAnimationFrame(loop);shell.className='';
+ const fresh=!collection.has(idx),elapsed=Math.max(0,18+bonus-remaining);
+ if(win){
+  collection.add(idx);best=best?Math.min(best,elapsed):elapsed;
+  try{localStorage.setItem('west-bell-v2',JSON.stringify({stamps:[...collection],best}))}catch{}
+ }
+ tally();
+ const goal=names.find((n,i)=>!collection.has(i)&&i!==idx);
+ pane.innerHTML='<div class="step">文思桥　/　'+names[idx]+'</div><h1>'+(win?'守桥成功，用时 '+elapsed.toFixed(1)+' 秒':'铃响了，还差 '+(7-kills)+' 架')+'</h1><div class="info"><p>击破 <em>'+kills+' / 7</em>　发射 '+shots+' 次　触发刻印 <em>'+procs+' 次</em>'+(bonus?'　争取了 '+bonus.toFixed(1)+' 秒':'')+'</p><p>'+(win?(fresh?'收到了「'+names[idx]+'」纪念章。':'这枚章已经点亮。')+'最快通关用时 '+best.toFixed(1)+' 秒。':hints[idx])+'</p><div id="marks"></div><p>'+(win&&goal?'下一枚试试「'+goal+'」　'+seals[Math.floor(names.indexOf(goal)/3)][0]+' × '+seals[3+names.indexOf(goal)%3][0]:win?'九枚章已集齐。再挑战一次自己的最快纪录。':'换一组刻印，或用原来的组合再试一次。')+'</p></div><div class="flex"><button class="bare" id="again">原组合再战</button><button class="primary" id="reset">换一套刻印　→</button></div>';
+ $('marks').innerHTML=names.map((s,i)=>'<span title="'+s+'" class="'+(collection.has(i)?'lit':'')+'">'+(collection.has(i)?'◆':'◇')+' '+(i+1)+'</span>').join('');
+ $('again').onclick=start;$('reset').onclick=()=>pick(0)
+}
+pick(0)
+</script></body></html>

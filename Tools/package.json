@@ -1,0 +1,14 @@
+{
+  "name": "westtaihu-campus-export",
+  "version": "1.0.0",
+  "scripts": {
+    "export": "node export.cjs",
+    "test": "node validate.cjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "three": "0.187.0"
+  },
+  "private": true
+}

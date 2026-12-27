@@ -1,0 +1,35 @@
+[Unit]
+Description=West Taihu squad rooms
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/westtaihu-squad/current
+ExecStart=/opt/westtaihu-squad/runtime-10.0.16/dotnet /opt/westtaihu-squad/current/SquadService.dll
+Environment=DOTNET_EnableDiagnostics=0
+Environment=DOTNET_PROCESSOR_COUNT=2
+Environment=DOTNET_GCHeapHardLimit=0C000000
+Environment=DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+Restart=on-failure
+RestartSec=4
+TimeoutStopSec=12
+Nice=5
+MemoryMax=320M
+CPUQuota=85%
+TasksMax=96
+UMask=0077
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+NoNewPrivileges=true
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+
+[Install]
+WantedBy=multi-user.target
