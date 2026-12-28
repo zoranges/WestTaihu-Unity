@@ -1,3 +1,15 @@
+# 西太湖 · 极速漫游
+
+**Android 0.10.0 测试版**　·　[下载 APK（78.9 MiB）](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.10.0/WestTaihu.apk)　·　[图文介绍与玩法](docs/android/0.10.0/README.md)　·　[下载联机实录](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.10.0/Campus.mp4)　·　[全部附件](https://github.com/zoranges/WestTaihu-Unity/releases/tag/v0.10.0)
+
+从图文信息中心南广场出发，约同学在文思桥碰面，一起打卡 27 个校园地标。想来一局快节奏的挑战，可以组建 2～4 人小队，在两分钟内击破三波无人机。
+
+[![西太湖公共校园实测，图文信息中心南广场上有带绿色名牌的在线玩家](docs/android/0.10.0/campus-crowd.png)](docs/android/0.10.0/README.md)
+
+> 手机安装请下载 **WestTaihu.apk**。本次更新包含安卓安装包和游戏介绍。下方是仓库原有的 Unity 工程文档，工程版本见标题。
+
+---
+
 # 西太湖 · 校园联合防卫与漫游 · Unity 移动版 0.8.1
 
 Unity 6000.3.31f1 LTS，URP 17.3.0，Android 横屏。这个工程与网页端独立，运行时不需要浏览器、Node、Python 或网页服务器。
