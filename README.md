@@ -1,14 +1,23 @@
 # 西太湖 · 极速漫游
 
-**Android 0.10.0 测试版**　·　[下载 APK（78.9 MiB）](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.10.0/WestTaihu.apk)　·　[图文介绍与玩法](docs/android/0.10.0/README.md)　·　[下载联机实录](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.10.0/Campus.mp4)　·　[全部附件](https://github.com/zoranges/WestTaihu-Unity/releases/tag/v0.10.0)
+**Android 0.11.0 测试版　/　自由模式**　　[下载 APK · 78.9 MiB](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.11.0/WestTaihu.apk)　·　[图文玩法](docs/android/0.11.0/README.md)　·　[14 秒联机实录](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.11.0/Free.mp4)　·　[全部附件](https://github.com/zoranges/WestTaihu-Unity/releases/tag/v0.11.0)
 
-从图文信息中心南广场出发，约同学在文思桥碰面，一起打卡 27 个校园地标。想来一局快节奏的挑战，可以组建 2～4 人小队，在两分钟内击破三波无人机。
+打开游戏就能和朋友进入同一个校园。在南广场互相切磋，到文思桥会合，或者沿着湖边探索 27 个地标。全程无需建房，没有波次和整局倒计时。
 
-[![西太湖公共校园实测，图文信息中心南广场上有带绿色名牌的在线玩家](docs/android/0.10.0/campus-crowd.png)](docs/android/0.10.0/README.md)
+[![两名在线玩家在文思桥会合，安卓自由模式实测](docs/android/0.11.0/free-meet.png)](docs/android/0.11.0/README.md)
 
-> 手机安装请下载 **WestTaihu.apk**。本次更新包含安卓安装包和游戏介绍。下方是仓库原有的 Unity 工程文档，工程版本见标题。
+**和朋友一起玩**　双方都安装 0.11.0，点右上角「全校」找人。打开名单，点对方的名字即可前往附近地标。旧版和新版使用独立的联机服务。
+
+**第一次交手**　左手移动，右手拖动开火键调整准星，点右下角切换「流光」和「赤曜」。护盾耗尽后 3 秒就近复活。打开手册或聊天时游戏仍在继续。
+
+适用于 Android 8.0 及以上的 ARM64 和 x86_64 设备。请下载 **WestTaihu.apk**，使用前可核对 [SHA-256 校验值](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.11.0/SHA256SUMS.txt)。本次更新包含测试安装包、游戏介绍和实测素材。仓库内的 Unity 源码仍为 0.8.1。
+
+[12 张离线截图](https://github.com/zoranges/WestTaihu-Unity/releases/download/v0.11.0/Free.html)　·　[查看历史版本](https://github.com/zoranges/WestTaihu-Unity/releases)
 
 ---
+
+<details>
+<summary>历史工程文档 · Unity 0.8.1</summary>
 
 # 西太湖 · 校园联合防卫与漫游 · Unity 移动版 0.8.1
 
@@ -160,3 +169,5 @@ python Tools/font.py
 ## 已知兼容性
 
 以 16 GB 内存设备为目标。实际流畅度还取决于 GPU、屏幕分辨率和散热。版本测试范围见[本次测试记录](Tests/RESULTS.md)、[0.7.0 记录](Tests/RESULTS-0.7.0.md)、[0.6.0 记录](Tests/RESULTS-0.6.0.md)、[0.5.0 记录](Tests/RESULTS-0.5.0.md)、[0.4.0 记录](Tests/RESULTS-0.4.0.md)、[0.3.0 记录](Tests/RESULTS-0.3.0.md)、[0.2.0 记录](Tests/RESULTS-0.2.0.md)和 [0.1.0 记录](Tests/RESULTS-0.1.0.md)。
+
+</details>
